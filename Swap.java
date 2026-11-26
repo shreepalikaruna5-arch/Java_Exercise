@@ -7,7 +7,6 @@ class Swap{
         temp = a;
         a = b;
         b = temp;
-        System.out.println("Before swapping: a = " + a + ", b = " + b);
-        System.out.println("After swapping: a = " + a + ", b = " + b);
+        System.out.println("Swapping: a = " + a + ", b = " + b);
     }
 }

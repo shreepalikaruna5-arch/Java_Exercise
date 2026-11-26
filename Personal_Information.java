@@ -11,6 +11,7 @@ class Personal_Information {
         System.out.print("Enter your age: ");
         int age = scanner.nextInt();
         scanner.nextLine(); 
+    
 
         System.out.print("Enter your address: ");
         String address = scanner.nextLine();
