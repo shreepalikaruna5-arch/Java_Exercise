@@ -9,6 +9,8 @@
 import java.util.Scanner;
 class Arithmetic_Operations{
     public static void main(String [] args){
+        Scanner sc = new Scanner(System.in)
+
         
     }
 }
