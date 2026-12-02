@@ -11,13 +11,12 @@ class Comparison {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the first number: ");
-        int num1 = sc.nextInt();
+        int a = sc.nextInt();
         System.out.print("Enter the second number: ");
-        int num2 = sc.nextInt();
-
-        System.out.println("Is " + num1 + " greater than " + num2 + "? " + (num1 > num2));
-        System.out.println("Is " + num1 + " less than " + num2 + "? " + (num1 < num2));
-        System.out.println("Are " + num1 + " and " + num2 + " equal? " + (num1 == num2));
-        System.out.println("Are " + num1 + " and " + num2 + " not equal? " + (num1 != num2));
+        int b = sc.nextInt();
+        System.out.println("Is " + a + " greater than " + b+ "? " + (a > b));
+        System.out.println("Is " + a + " less than " + b + "? " + (a < b));
+        System.out.println("Are " + a + " and " + b + " equal? " + (a == b));
+        System.out.println("Are " + a + " and " +b+ " not equal? " + (a != b));
     }
 }

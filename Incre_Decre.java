@@ -11,14 +11,9 @@ class Incre_Decre{
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter an integer: ");
         int a = sc.nextInt();
-        System.out.println("Original value: " + a);
-        System.out.println("Post-increment (a++): " + (a++));
-        System.out.println("Value after post-increment: " + a);
-        System.out.println("Pre-increment (++a): " + (++a));
-        System.out.println("Value after pre-increment: " + a);
-        System.out.println("Post-decrement (a--): " + (a--));
-        System.out.println("Value after post-decrement: " + a);
-        System.out.println("Pre-decrement (--a): " + (--a));
-        System.out.println("Value after pre-decrement: " + a);
+        System.out.println("Value of a++ " + a++);
+        System.out.println("Value of ++a " + ++a);
+        System.out.println("Value of a-- " + a--);
+        System.out.println("Value of --a " + --a);
     }
 }

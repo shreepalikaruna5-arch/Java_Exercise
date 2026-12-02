@@ -1,7 +1,8 @@
 /**
  * 22. **Electricity Bill Calculator**
 
-    Ask the user to enter the number of electricity units consumed. Calculate the bill using the following rates:
+    Ask the user to enter the number of electricity units consumed.
+     Calculate the bill using the following rates:
 
     \| Units consumed | Rate per unit |\
     \|---|---:|\
