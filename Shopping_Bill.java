@@ -12,10 +12,13 @@ import java.util.Scanner;
 class Shopping_Bill{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
+        
         System.out.print("Enter product name: ");
         String productName = sc.nextLine();
+
         System.out.print("Enter quantity: ");
         int quantity = sc.nextInt();
+
         System.out.print("Enter price per item: ");
         double pricePerItem = sc.nextDouble();
 
