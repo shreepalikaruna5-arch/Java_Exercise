@@ -9,13 +9,15 @@ import java.util.Scanner;
 class Exam_Result_Calculator{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
-        double s_marks;
         System.out.println("Accept marks of only three subjects!");
-        for(int i = 1; i<=3; i++){
-            System.out.print("Enter the subject" +i+ " marks:");
-            s_marks = sc.nextDouble();
-        }
-        double total_marks ;
-        total_marks= total_marks + s_marks;
+        System.out.print("Enter the subject marks:");
+        double s_1 = sc.nextDouble();
+        System.out.print("Enter the subject marks:");
+        double s_2 = sc.nextDouble();
+        System.out.print("Enter the subject marks:");
+        double s_3 = sc.nextDouble();
+        total_marks = s_1 + s_2 + s_3;
+        System.out.println("Total marks:" + total_marks);
+        
     }
 }

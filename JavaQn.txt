@@ -111,7 +111,6 @@ These exercises are designed to help students develop logical thinking and pract
 
     Accept marks in three subjects. Calculate total and average marks. Also display whether the student has scored above 40 in every subject using logical operators.
 28. **Gross and Net Salary**
-
     Accept basic salary. Calculate:
     - HRA = 20% of basic salary
     - DA = 15% of basic salary
