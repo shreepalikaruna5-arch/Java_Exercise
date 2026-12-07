@@ -155,8 +155,8 @@ System.out.println(result);
 int a = 17;
 int b = 5;
 ```
-
-Display the results of `a / b` and `a / (double)b`.
+`.
+Display the results of `a / b` and `a / (double)b
 
 33\. **Type Conversion:** Accept an integer from the user and convert it into:
 
@@ -202,4 +202,7 @@ Ask students to follow these rules while solving the exercises:
 5. Display output with meaningful messages.
 6. Do not use `if-else`, loops, or arrays unless an exercise explicitly requires them. This keeps the focus on the current chapters.
 
-**My teaching recommendation:** Start with exercises 1–14 individually, then give exercises 15–30 as lab assignments. Use exercises 31–37 for a classroom quiz or practical examination. This will help students understand the concepts before moving into conditional statements and loops.
+**My teaching recommendation:** 
+ Start with exercises 1–14 individually, then give exercises 15–30 as lab assignments.
+ Use exercises 31–37 for a classroom quiz or practical examination.
+ This will help students understand the concepts before moving into conditional statements and loops.

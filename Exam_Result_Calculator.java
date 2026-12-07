@@ -16,8 +16,15 @@ class Exam_Result_Calculator{
         double s_2 = sc.nextDouble();
         System.out.print("Enter the subject marks:");
         double s_3 = sc.nextDouble();
-        total_marks = s_1 + s_2 + s_3;
+        double total_marks = s_1 + s_2 + s_3;
+        double average_marks = total_marks / 3;
         System.out.println("Total marks:" + total_marks);
-        
+        System.out.println("Average marks:" + average_marks);
+        if(s_1 > 40 && s_2 > 40 && s_3 > 40){
+            System.out.println("The student has scored above 40 in every subject.");
+        }
+        else{
+            System.out.println("The student has not scored above 40 in every subject.");
+        }
     }
 }
